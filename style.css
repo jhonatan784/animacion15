@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #0c0c0e;
+    color: #e2e2e2;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* ENCABEZADO */
+.title {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(90deg, #00eaff, #0077ff);
+    color: #0c0c0e;
+}
+
+.title h1 {
+    margin: 0;
+    font-size: 60px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.title span {
+    color: #ffffff;
+}
+
+.subtitle {
+    margin-top: 5px;
+    font-size: 18px;
+}
+
+/* SECCIÓN HISTORIA */
+.historia {
+    width: 80%;
+    margin: 40px auto;
+    background: #16161a;
+    padding: 20px 30px;
+    border-left: 5px solid #00eaff;
+    border-radius: 6px;
+}
+
+/* TARJETAS DE JUEGOS */
+.juego {
+    width: 80%;
+    margin: 50px auto;
+}
+
+.juego h3 {
+    color: #00eaff;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.card {
+    display: flex;
+    gap: 20px;
+    background: #1a1a1f;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #0077ff33;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    border-color: #00eaff;
+}
+
+/* CAJA SIN IMAGEN */
+.image-box {
+    width: 300px;
+    height: 200px;
+    background: #0e0e11;
+    border: 2px dashed #00eaff;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #00eaff;
+    font-size: 18px;
+}
+
+.texto h4 {
+    margin: 10px 0 5px;
+    color: #00eaff;
+    font-size: 20px;
+}
+
+.texto p {
+    margin: 0 0 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 800px) {
+    .card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .image-box {
+        width: 100%;
+    }
+}
+
+.anim-scroll {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+    filter: blur(8px);
+    transition:
+        opacity 0.7s ease-out,
+        transform 0.7s ease-out,
+        filter 0.7s ease-out,
+        text-shadow 0.4s ease-out;
+    text-shadow: 0 0 0px #00eaff;
+}
+
+.anim-scroll.visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+    text-shadow: 0 0 12px #00eaffaa;
+}
